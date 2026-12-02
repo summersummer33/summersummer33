@@ -1,16 +1,22 @@
-## Hi there 👋
+# Tian Xia 
 
-<!--
-**summersummer33/summersummer33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Harbin Institute of Technology, Shenzhen**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a researcher at Harbin Institute of Technology, Shenzhen, China.
+
+My research interests include artificial intelligence, machine learning, robotics, and AI for Science.
+
+## Research Interests
+
+- Artificial Intelligence and Machine Learning
+- Robotics and Embodied Intelligence
+- Scientific Machine Learning
+- Nanopore Sensing and Signal Processing
+- Physics-Informed Deep Learning
+
+## Contact
+
+- Email: 26s165099@stu.hit.edu.cn
+- GitHub: https://github.com/summersummer33
